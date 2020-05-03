@@ -1,1 +1,1 @@
-NLP capstone project @copy; NLP-Team-2020
+NLP capstone project @copyright; NLP-Team-2020
