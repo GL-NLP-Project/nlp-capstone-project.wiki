@@ -7,7 +7,12 @@
 3. Columns "Short description" has 2 Blanks and column "Descrition" has 1 Blank.
 4. Columns "Short description" & "Description" would need text cleanup as it has many special characters.
 
+
 **Note**: Text cleanup needed - Need to figure out best way to do so,keras tokenizer ? manual cleanup ?
+
+Sample Data:
+
+rodnc', 'ansprechpartner', 'r.', 'wunthyder', 'ç”µè„‘æ—\xa0æ³•æ‰“å¼€ç½‘é¡µã€‚å¼\xa0å·¥æ‚¨å¥½ï¼\x81', 'æˆ‘çš„ç”µè„‘è¿žæž¥å…¬å\x8f¸ç½‘ç»œæ—\xa0æ³•ä½¿ç”¨ï¼ˆä½†', 'ç\xad‰æ\xad£å¸¸ï¼‰ï¼œä¿¡æ\x81¯å¦‚ä¸‹ï¼šï¼ˆcrmæ—\xa0æ³•ç™»é™†ï¼œvpnæ—\xa0æ³•è¿žæž¥ï¼œethicsæ—\xa0æ³•è¿žæž¥ï¼œä½†é‚®ä»¶å\x8f¯ä»¥æ\xad£å¸¸æž¥æ”¶ï¼‰', 'å¦‚ä½•è§£å†³ï¼ÿ', 'downfrom', 'mdghayi', 'redytudy', 'dhec', 'ordinate.', 'rwuqydvo', 'anecdfps', 'masters.', 'timeanti', 'override', 'nett', 'crops', 'hone', 'zdgnlqkc.zfjbpntg', 'gmnhjfbw', 'farnwhji', 'gmnhjfbw.farnwhji', 'extraïƒ\xa0delivery', 'outputïƒ\xa0', 'method.', 'kenny', 'pkj', 'prakaythsh', 'kujigalore', 'locked.windows', 'mzyejqvd', 'xzbtcfar', 'gilbrmuyt', 'deniedaccess', 'attachmentno', 'lunch.', 'bee', 'dateit', 'actively', 'callcalls', 'combxind.bvptuqxr', 'revelj', 'meetings.danyhuie', 'meetings.', 'verbindungen', 'zuhause', 'einwã¤hlen.',
 
 ### ** Understanding the structure of data**
 
@@ -106,6 +111,8 @@ Missing entries in the Description columns can be dealt with concatenating the t
 
 ### * Visualizing different text features
 ### * Text pre-processing
+
+Punctuations, stopwords, stemming, lemmetization
 Its important to know the capabilities of each for various cases to split on a regex and filter on a regex
 1. Keras Tokenizer
 2. NLTK library
