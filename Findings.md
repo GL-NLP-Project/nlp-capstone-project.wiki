@@ -1,7 +1,7 @@
 ##  Milestone 1: Pre-Processing, Data Visualisation and EDA
 
 
-### ** Exploring the given Data files** 
+### * Exploring the given Data files 
 1. Explored the csv file in excel using Data filters to find Blanks(missing values) in different columns.
 2. 8500 records/datapoints with 4 columns. 
 3. Columns "Short description" has 2 Blanks and column "Descrition" has 1 Blank.
@@ -11,7 +11,7 @@
 
 ### ** Understanding the structure of data**
 
-4. Target column "Assignment Group" has 74 unique labels, and is heavily skewed/imbalanced w.r.t class distribution. One of the class "GRP_0" has 3976 records, this is strongly represented class. There are many other classes with have just 1 record.
+Target column "Assignment Group" has 74 unique labels, and is heavily skewed/imbalanced w.r.t class distribution. One of the class "GRP_0" has 3976 records, this is strongly represented class. There are many other classes with have just 1 record.
 Below is the glimpse of class distribution for all the classes in "Assignment Group". 
 
 **GRP_0     3976**
@@ -74,21 +74,25 @@ GRP_42      37
 **GRP_61       1**
 **GRP_64       1**
 **GRP_73       1**
+
 **GRP_70       1**
+
 **GRP_67       1**
+
 Name: Assignment group, Length: 74, dtype: int64
 
 **Note:** For our model to learn all scenarios, and classify with good accuracy, We will need to either upsample the under-represented classes or down sample the strongly represented classes.
 Can we used SMOTE ? How is upsampling or downsampling done for text data (NLP data), check on various solutions
 
+### * Missing points in data
 
+Missing entries in the Description columns can be dealt with concatenating the two columns. Lets concate "Short description" with "Description" column to create a third column as "Full Description", and then do a text cleanup on this column. This way we get rid of missing/blank data.
+(Concatenation helps to gather more info about a Ticket and also fill up the missing data and both the columns are not blank for any given entry)
 
-
-* Missing points in data
-* Finding inconsistencies in the data
-* Visualizing different patterns
-* Visualizing different text features
-* Dealing with missing values
-* Text pre-processing
-* Creating word vocabulary from the corpus of report text data
-* Creating tokens as required
+### * Finding inconsistencies in the data
+### * Visualizing different patterns
+### * Visualizing different text features
+### * Dealing with missing values
+### * Text pre-processing
+### * Creating word vocabulary from the corpus of report text data
+### * Creating tokens as required
