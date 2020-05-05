@@ -89,6 +89,13 @@ Can we used SMOTE ? How is upsampling or downsampling done for text data (NLP da
 Missing entries in the Description columns can be dealt with concatenating the two columns. Lets concate "Short description" with "Description" column to create a third column as "Full Description", and then do a text cleanup on this column. This way we get rid of missing/blank data.
 (Concatenation helps to gather more info about a Ticket and also fill up the missing data and both the columns are not blank for any given entry)
 
+(data.isna() == True).sum()
+Short description    8
+Description          1
+Caller               0
+Assignment group     0
+dtype: int64
+
 ### * Finding inconsistencies in the data
 ### * Visualizing different patterns
 ### * Visualizing different text features
