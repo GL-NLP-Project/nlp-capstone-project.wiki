@@ -2,7 +2,7 @@
 
 
 ### * Exploring the given Data files 
-1. Explored the csv file in excel using Data filters to find Blanks(missing values) in different columns.
+1. Explored the csv file Tickets.xlsx in excel using Data filters to find Blanks(missing values) in different columns.
 2. 8500 documents/records/datapoints with 4 columns. 
 3. Columns "Short description" has 2 Blanks and column "Descrition" has 1 Blank.
 4. Columns "Short description" & "Description" would need text cleanup as it has many special characters.
