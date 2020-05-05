@@ -112,7 +112,8 @@ Missing entries in the Description columns can be dealt with concatenating the t
 ### * Visualizing different text features
 ### * Text pre-processing
 
-Punctuations, stopwords, stemming, lemmetization
+Punctuations, stopwords, 
+stemming, lemmetization will help to reduce the corpus size and just keep the root words
 Its important to know the capabilities of each for various cases to split on a regex and filter on a regex
 1. Keras Tokenizer
 2. NLTK library
